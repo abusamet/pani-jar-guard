@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="Pani Jar Guard">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071a2e"/>
+      <stop offset="1" stop-color="#0d2f4f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="360" fill="url(#bg)"/>
+  <rect x="0" y="352" width="1280" height="8" fill="#d4af37"/>
+  <g transform="translate(90,70)">
+    <rect x="35" y="0" width="60" height="26" rx="6" fill="#d4af37"/>
+    <path d="M45 26 h40 l14 34 v120 a18 18 0 0 1 -18 18 h-32 a18 18 0 0 1 -18 -18 v-120 z" fill="#123f63" stroke="#7fd4c1" stroke-width="4"/>
+    <path d="M31 110 h68 v70 a18 18 0 0 1 -18 18 h-32 a18 18 0 0 1 -18 -18 z" fill="#1b7f8e" opacity="0.85"/>
+    <path d="M40 140 q12 -12 25 0 t25 0" fill="none" stroke="#bff3e6" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <text x="280" y="150" font-family="Segoe UI, Arial, sans-serif" font-size="72" font-weight="700" fill="#ffffff">Pani Jar Guard</text>
+  <text x="284" y="205" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#7fd4c1">Every jar counted. Every deposit covered.</text>
+  <text x="284" y="255" font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#c9d6e3">Offline jar-water delivery audit for Bangladesh — jars held, dues, refill-due, driver counts</text>
+</svg>
