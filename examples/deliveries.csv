@@ -1,0 +1,10 @@
+date,customer_id,full_delivered,empty_returned,damaged_returned,amount_charged,amount_paid,driver
+2026-12-05,C001,2,1,0,120,120,Driver A
+2026-12-12,C001,2,2,0,120,60,Driver A
+2026-12-19,C001,2,1,1,120,120,Driver A
+2026-12-07,C002,4,1,0,220,0,Driver B
+2026-12-14,C002,4,2,0,220,220,Driver B
+2026-12-21,C002,4,2,0,220,0,Driver B
+2026-12-06,C003,1,0,0,60,60,Driver A
+2026-12-09,C004,2,0,0,100,100,Driver C
+2026-12-22,C999,1,0,0,60,60,Driver C

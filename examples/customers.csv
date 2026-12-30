@@ -1,0 +1,5 @@
+customer_id,name,phone,area,route_day,price_per_jar,deposit_paid,opening_jars,opening_due,status
+C001,Rahim Uddin,01711000001,Mirpur,saturday,60,300,1,0,active
+C002,Office ABC,01711000002,Uttara,monday,55,0,2,500,active
+C003,Nusrat Jahan,01711000003,Mirpur,saturday,60,600,0,0,closed
+C004,Karim Store,01711000004,Badda,wednesday,50,200,3,0,paused
