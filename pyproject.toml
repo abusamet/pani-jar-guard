@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pani-jar-guard"
+version = "0.1.0"
+description = "Offline audit for Bangladesh jar-water delivery: jars held per customer, deposit coverage, dues, refill-due prediction, driver reconciliation, EN/BN reports."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Abu Samet Ibna Haque" }]
+requires-python = ">=3.9"
+keywords = ["bangladesh", "water-jar", "delivery", "deposit", "small-business", "audit"]
+
+[project.scripts]
+pani-jar-guard = "pani_jar_guard.cli:main"
+
+[tool.setuptools]
+packages = ["pani_jar_guard"]
